@@ -1,4 +1,23 @@
-# Async Queue Manager
+<div align="center">
+
+# async-queue-manager-tsk
+
+**Run async tasks in dependency order. DAG scheduling, adaptive concurrency, retries with backoff.**
+
+[![npm version](https://img.shields.io/npm/v/async-queue-manager-tsk?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/async-queue-manager-tsk)
+[![downloads](https://img.shields.io/npm/dm/async-queue-manager-tsk?style=flat-square&color=cb3837&label=downloads%2Fmonth)](https://www.npmjs.com/package/async-queue-manager-tsk)
+[![install size](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fpackagephobia.com%2Fv2%2Fapi.json%3Fp%3Dasync-queue-manager-tsk&query=%24.install.pretty&label=install%20size&style=flat-square&color=blue)](https://packagephobia.com/result?p=async-queue-manager-tsk)
+[![license](https://img.shields.io/npm/l/async-queue-manager-tsk?style=flat-square&color=blue)](LICENSE)
+[![node](https://img.shields.io/node/v/async-queue-manager-tsk?style=flat-square&color=339933&logo=node.js&logoColor=white)](https://nodejs.org)
+[![CI](https://img.shields.io/github/actions/workflow/status/Tisankan-dev/async-queue-manager-tsk/ci.yml?branch=main&style=flat-square&logo=github&label=ci)](https://github.com/Tisankan-dev/async-queue-manager-tsk/actions)
+[![last commit](https://img.shields.io/github/last-commit/Tisankan-dev/async-queue-manager-tsk?style=flat-square&logo=github&color=orange)](https://github.com/Tisankan-dev/async-queue-manager-tsk/commits/main)
+[![issues](https://img.shields.io/github/issues/Tisankan-dev/async-queue-manager-tsk?style=flat-square&logo=github)](https://github.com/Tisankan-dev/async-queue-manager-tsk/issues)
+[![good first issues](https://img.shields.io/github/issues/Tisankan-dev/async-queue-manager-tsk/good%20first%20issue?style=flat-square&color=7057ff&label=good%20first%20issues)](https://github.com/Tisankan-dev/async-queue-manager-tsk/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square&logo=github)](https://github.com/Tisankan-dev/async-queue-manager-tsk/issues)
+
+</div>
+
+---
 
 A powerful Node.js package for managing asynchronous task queues with DAG-based dependencies, adaptive concurrency, and real-time monitoring.
 
